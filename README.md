@@ -2,10 +2,6 @@
 
 [![Email](https://img.shields.io/badge/Email-audguscjf@gmail.com-blue?style=flat-square&logo=gmail)](mailto:audguscjf@gmail.com)
 [![Phone](https://img.shields.io/badge/Phone-010--3281--4319-green?style=flat-square&logo=whatsapp)](tel:010-3281-4319)
-[![Portfolio](https://img.shields.io/badge/Portfolio-My_Website-blue?style=flat-square&logo=google-chrome)](https://myeonghyeoncheol.github.io/portpolio/index.html)
-
-### portpolio website
-https://myeonghyeoncheol.github.io/portpolio/index.html
 
 ### 🛠 Tech Stacks
 **Language**
@@ -21,7 +17,6 @@ https://myeonghyeoncheol.github.io/portpolio/index.html
 **Frontend**
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 
 **Database & Tools**
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
