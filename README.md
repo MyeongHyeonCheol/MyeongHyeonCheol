@@ -10,7 +10,7 @@
 <br>
 
 <a href="https://app.notion.com/p/95d7a3c0a4ec827b83b781b3515d7e1e"><img src="https://img.shields.io/badge/Notion_Portfolio-000000?style=for-the-badge&logo=notion&logoColor=white"></a>
-<a href="./명현철_포트폴리오.pdf"><img src="https://img.shields.io/badge/Portfolio_PDF-B30B00?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"></a>
+<a href="./portfolio.pdf"><img src="https://img.shields.io/badge/Portfolio_PDF-B30B00?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"></a>
 <a href="mailto:audguscjf@naver.com"><img src="https://img.shields.io/badge/audguscjf@naver.com-03C75A?style=for-the-badge&logo=naver&logoColor=white"></a>
 
 </div>
@@ -78,7 +78,7 @@ IMU 센서 기반 운동 자세 코칭 AIoT 서비스
 - 점수는 서버 계산식, LLM은 코칭 문구만 담당해 같은 입력이면 같은 점수
 - 토큰 갱신 중 일시 오류에도 로그인 유지, 회귀 테스트 **25개** 통과
 
-> 문제 해결 과정과 다이어그램은 [Notion 포트폴리오](https://app.notion.com/p/95d7a3c0a4ec827b83b781b3515d7e1e)와 [PDF](./명현철_포트폴리오.pdf)에 정리했습니다.
+> 문제 해결 과정과 다이어그램은 [Notion 포트폴리오](https://app.notion.com/p/95d7a3c0a4ec827b83b781b3515d7e1e)와 [PDF](./portfolio.pdf)에 정리했습니다.
 
 <br>
 
